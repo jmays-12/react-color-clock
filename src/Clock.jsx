@@ -26,7 +26,7 @@ export default function Clock() {
                         <span className="minute">{format(time, "mm")}</span>
                         <span className="timeSeparator">:</span>
                         <span className="second">{format(time, "ss")}</span>
-                        <span className="ampm" data-period={period}>{period}</span>
+                        <span className="ampm" data-period={period}>{period.toUpperCase()}</span>
                     </div>
                     <span className="timeZone">({format(time, "O")})</span>
                 </div>
