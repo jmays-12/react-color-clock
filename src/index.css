@@ -121,11 +121,11 @@ body {
 }
 
 .ampm[data-period="am"] {
-    color: #f5b342; /* warm morning-sun tone */
+    color: #f5b342; /* warm morning-sun tone for AM */
 }
 
 .ampm[data-period="pm"] {
-    color: #03185a; /* your existing cool accent, evening/night feel */
+    color: #03185a; /* evening/night feel for PM */
 }
 
 .timeSeparator {
@@ -160,6 +160,7 @@ body {
 }
 
 .second {
+    /* subtle pulse for the seconds changing */
     animation: pulse 1s ease-in-out infinite;
 }
 
