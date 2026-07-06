@@ -70,11 +70,7 @@ npm run preview
 
 ## Screenshots
 
-### Light mode
-
-![Digital clock web app](screenshots/color-clock.png)
-
-> Add your screenshots to a `screenshots/` folder in the project root, named `clock-light.png` and `clock-dark.png` (or update the paths above to match your filenames).
+![Digital clock](screenshots/color-clock.png)
 
 ## Built With
 
